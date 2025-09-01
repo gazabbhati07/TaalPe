@@ -1,0 +1,16 @@
+com\taalpe\controller\VideoController.class
+com\taalpe\repository\UserRepository.class
+com\taalpe\service\UserService.class
+com\taalpe\config\SwaggerConfig.class
+com\taalpe\controller\HomeController.class
+com\taalpe\model\User.class
+com\taalpe\controller\UserController.class
+com\taalpe\dto\UserUpdateDto.class
+com\taalpe\config\SecurityConfig.class
+com\taalpe\config\WebConfig.class
+com\taalpe\dto\UserResponseDto.class
+com\taalpe\dto\UserCreateDto.class
+com\taalpe\service\VideoUploadService.class
+com\taalpe\model\Video.class
+com\taalpe\config\AwsConfig.class
+com\taalpe\TaalPeApplication.class
